@@ -29,3 +29,5 @@ This is the main page where your notes are displayed.
    ```bash
    ./main.sh
    ```
+
+4. Open the website in localhost:5173.
