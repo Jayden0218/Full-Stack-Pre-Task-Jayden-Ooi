@@ -1,7 +1,26 @@
-# File-Management-System
+# File Management System 🌐
 
-This is File Management System Project
+Welcome to the File Management System! This is the perfect place to securely store your files on the cloud. ☁️
 
-How to run:
+You can easily perform CRUD (Create, Read, Update, Delete) operations directly from our website. 🔄
 
-1. Go to terminal, and run ./main.sh
+Enjoy the experience, and let us handle the files you need to remember. 😊
+
+## Screenshots 📸
+
+### Login Page
+
+This is the login page where users can log in or sign up.
+![Login Page](images/loginPage.png)
+
+### Main Page
+
+This is the main page where your notes are displayed.
+![Main Page](images/notePage.png)
+
+## How to Run 🚀
+
+1. Open the terminal and run the following command:
+   ```bash
+   ./main.sh
+   ```
