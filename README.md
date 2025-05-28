@@ -20,7 +20,12 @@ This is the main page where your notes are displayed.
 
 ## How to Run 🚀
 
-1. Open the terminal and run the following command:
+1. Clone this GitHub repository.
+
+2. Ensure Docker is running on your desktop.
+
+3. Open your terminal and execute the following command:
+
    ```bash
    ./main.sh
    ```
